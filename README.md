@@ -13,7 +13,7 @@ I’m [**Abhinab Choudhury**](https://github.com/abhinab-choudhury), a developer
 ## My recent pull requests
 
 - [docs: refresh README for on-device architecture and aesthetics](https://github.com/abhinab-choudhury/Crop-AI/pull/6) on [abhinab-choudhury/Crop-AI](https://github.com/abhinab-choudhury/Crop-AI) (2 weeks ago)
-- [Add Nix flake for liteparse](https://github.com/run-llama/liteparse/pull/562) on [run-llama/liteparse](https://github.com/run-llama/liteparse) (4 weeks ago)
+- [Add Nix flake for liteparse](https://github.com/run-llama/liteparse/pull/562) on [run-llama/liteparse](https://github.com/run-llama/liteparse) (1 month ago)
 - [feat: add Go language support for LiteParse](https://github.com/run-llama/liteparse/pull/533) on [run-llama/liteparse](https://github.com/run-llama/liteparse) (1 month ago)
 - [Sponser image scaling 2543](https://github.com/django/djangoproject.com/pull/2944) on [django/djangoproject.com](https://github.com/django/djangoproject.com) (1 month ago)
 - [github issure template updated](https://github.com/abhinab-choudhury/ShortWave/pull/15) on [abhinab-choudhury/ShortWave](https://github.com/abhinab-choudhury/ShortWave) (1 month ago)
