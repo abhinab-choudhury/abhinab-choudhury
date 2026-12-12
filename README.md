@@ -4,8 +4,8 @@ I’m [**Abhinab Choudhury**](https://github.com/abhinab-choudhury), a developer
 
 ## What I’m currently working on
 
-- [abhinab-choudhury/portfolio](https://github.com/abhinab-choudhury/portfolio) - My Personal Portfolio (today)
-- [abhinab-choudhury/rps](https://github.com/abhinab-choudhury/rps) - rock-paper-scissors | minor-project (1 day ago)
+- [abhinab-choudhury/portfolio](https://github.com/abhinab-choudhury/portfolio) - My Personal Portfolio (1 day ago)
+- [abhinab-choudhury/rps](https://github.com/abhinab-choudhury/rps) - rock-paper-scissors | minor-project (2 days ago)
 - [abhinab-choudhury/ShortWave](https://github.com/abhinab-choudhury/ShortWave) - Shortwave, Native to your pocket | Andriod App | Web App (2 weeks ago)
 - [abhinab-choudhury/Crop-AI](https://github.com/abhinab-choudhury/Crop-AI) - Hackathon | SIH 2025 | SIH25030  | "AI-powered crop diagnosis, disease detection, and multilingual farming assistant - empowering farmers with real-time, offline-ready agricultural insights." (2 weeks ago)
 - [abhinab-choudhury/dot-chat](https://github.com/abhinab-choudhury/dot-chat) - Chat application with Agentic Capablity and Persistent Memory (3 weeks ago)
