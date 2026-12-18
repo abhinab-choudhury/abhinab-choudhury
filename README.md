@@ -4,16 +4,16 @@ I’m [**Abhinab Choudhury**](https://github.com/abhinab-choudhury), a developer
 
 ## What I’m currently working on
 
-- [abhinab-choudhury/ai-model](https://github.com/abhinab-choudhury/ai-model) -  (4 days ago)
-- [abhinab-choudhury/portfolio](https://github.com/abhinab-choudhury/portfolio) - My Personal Portfolio (5 days ago)
+- [abhinab-choudhury/ai-model](https://github.com/abhinab-choudhury/ai-model) -  (5 days ago)
+- [abhinab-choudhury/portfolio](https://github.com/abhinab-choudhury/portfolio) - My Personal Portfolio (6 days ago)
 - [abhinab-choudhury/rps](https://github.com/abhinab-choudhury/rps) - rock-paper-scissors | minor-project (1 week ago)
 - [abhinab-choudhury/ShortWave](https://github.com/abhinab-choudhury/ShortWave) - Shortwave, Native to your pocket | Andriod App | Web App (3 weeks ago)
 - [abhinab-choudhury/Crop-AI](https://github.com/abhinab-choudhury/Crop-AI) - Hackathon | SIH 2025 | SIH25030  | "AI-powered crop diagnosis, disease detection, and multilingual farming assistant - empowering farmers with real-time, offline-ready agricultural insights." (3 weeks ago)
 
 ## My recent pull requests
 
-- [fix: stop leaking admin emails in user serializer (#8510)](https://github.com/CircuitVerse/CircuitVerse/pull/8511) on [CircuitVerse/CircuitVerse](https://github.com/CircuitVerse/CircuitVerse) (1 day ago)
-- [fix: add fallback UI for missing or invalid project images (#570)](https://github.com/CircuitVerse/mobile-app/pull/687) on [CircuitVerse/mobile-app](https://github.com/CircuitVerse/mobile-app) (1 day ago)
+- [fix: stop leaking admin emails in user serializer (#8510)](https://github.com/CircuitVerse/CircuitVerse/pull/8511) on [CircuitVerse/CircuitVerse](https://github.com/CircuitVerse/CircuitVerse) (2 days ago)
+- [fix: add fallback UI for missing or invalid project images (#570)](https://github.com/CircuitVerse/mobile-app/pull/687) on [CircuitVerse/mobile-app](https://github.com/CircuitVerse/mobile-app) (2 days ago)
 - [docs: refresh README for on-device architecture and aesthetics](https://github.com/abhinab-choudhury/Crop-AI/pull/6) on [abhinab-choudhury/Crop-AI](https://github.com/abhinab-choudhury/Crop-AI) (3 weeks ago)
 - [Add Nix flake for liteparse](https://github.com/run-llama/liteparse/pull/562) on [run-llama/liteparse](https://github.com/run-llama/liteparse) (1 month ago)
 - [feat: add Go language support for LiteParse](https://github.com/run-llama/liteparse/pull/533) on [run-llama/liteparse](https://github.com/run-llama/liteparse) (1 month ago)
