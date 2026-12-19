@@ -4,7 +4,7 @@ I’m [**Abhinab Choudhury**](https://github.com/abhinab-choudhury), a developer
 
 ## What I’m currently working on
 
-- [abhinab-choudhury/ai-model](https://github.com/abhinab-choudhury/ai-model) -  (6 days ago)
+- [abhinab-choudhury/offensive-detection](https://github.com/abhinab-choudhury/offensive-detection) -  (6 days ago)
 - [abhinab-choudhury/portfolio](https://github.com/abhinab-choudhury/portfolio) - My Personal Portfolio (1 week ago)
 - [abhinab-choudhury/rps](https://github.com/abhinab-choudhury/rps) - rock-paper-scissors | minor-project (1 week ago)
 - [abhinab-choudhury/ShortWave](https://github.com/abhinab-choudhury/ShortWave) - Shortwave, Native to your pocket | Andriod App | Web App (3 weeks ago)
