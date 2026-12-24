@@ -6,8 +6,8 @@ I’m [**Abhinab Choudhury**](https://github.com/abhinab-choudhury), a developer
 
 - [abhinab-choudhury/offensive-detection](https://github.com/abhinab-choudhury/offensive-detection) -  (1 week ago)
 - [abhinab-choudhury/portfolio](https://github.com/abhinab-choudhury/portfolio) - My Personal Portfolio (1 week ago)
-- [abhinab-choudhury/rps](https://github.com/abhinab-choudhury/rps) - rock-paper-scissors | minor-project (1 week ago)
-- [abhinab-choudhury/ShortWave](https://github.com/abhinab-choudhury/ShortWave) - Shortwave, Native to your pocket | Andriod App | Web App (4 weeks ago)
+- [abhinab-choudhury/rps](https://github.com/abhinab-choudhury/rps) - rock-paper-scissors | minor-project (2 weeks ago)
+- [abhinab-choudhury/ShortWave](https://github.com/abhinab-choudhury/ShortWave) - Shortwave, Native to your pocket | Andriod App | Web App (1 month ago)
 - [abhinab-choudhury/Crop-AI](https://github.com/abhinab-choudhury/Crop-AI) - Hackathon | SIH 2025 | SIH25030  | "AI-powered crop diagnosis, disease detection, and multilingual farming assistant - empowering farmers with real-time, offline-ready agricultural insights." (1 month ago)
 
 ## My recent pull requests
